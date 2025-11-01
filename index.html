@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TODO: Your Name – Original Paintings</title>
+  <meta name="description" content="Original paintings by TODO: Your Name. Worldwide shipping from Finland." />
+  <style>
+    :root { --bg:#0f1115; --card:#151822; --text:#e9ecf1; --muted:#a9b1bd; --accent:#7dd3fc; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:var(--bg); color:var(--text); }
+    header, footer { max-width: 1100px; margin: 0 auto; padding: 24px 16px; }
+    header { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+    .brand { display:flex; align-items:center; gap:12px; }
+    .brand img { width:40px; height:40px; border-radius:8px; object-fit:cover; }
+    .brand h1 { font-size:20px; margin:0; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:14px; }
+    nav a:hover { color:var(--text); }
+    .hero { max-width:1100px; margin: 0 auto; padding: 0 16px 16px; }
+    .hero h2 { font-size:28px; margin: 8px 0 6px; }
+    .hero p { color:var(--muted); margin: 0 0 12px; }
+    .grid { max-width:1100px; margin: 0 auto; padding: 8px 16px 32px; display:grid; gap:16px;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+    .card { background:var(--card); border:1px solid #22263a; border-radius:16px; overflow:hidden; display:flex; flex-direction:column; }
+    .card img { width:100%; height:260px; object-fit:cover; background:#0b0d12; }
+    .card .content { padding:14px; display:flex; flex-direction:column; gap:8px; }
+    .title { font-weight:600; }
+    .meta { color:var(--muted); font-size:14px; }
+    .price { font-size:18px; font-weight:700; }
+    .btn { display:inline-block; text-align:center; padding:10px 12px; border-radius:10px; border:1px solid #2a3149;
+           background:linear-gradient(180deg, #1b2030, #171b28); color:var(--text); text-decoration:none; }
+    .btn:hover { outline:2px solid #2f3a58; }
+    .badge { font-size:12px; color:#93e5ab; border:1px solid #285a3a; background:#122017; padding:2px 8px; border-radius:999px; }
+    .row { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    footer { color:var(--muted); font-size:14px; border-top:1px solid #20263a; }
+    .policies { display:flex; flex-wrap:wrap; gap:12px; margin-top:8px; }
+    .sold { opacity:0.6; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#f5f7fb; --card:#ffffff; --text:#0b1220; --muted:#566077; }
+      body { background:#f5f7fb; }
+      .card { border-color:#e6e9f2; }
+      footer { border-top-color:#e6e9f2; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <!-- Optional logo -->
+      <!-- <img src="logo.png" alt="Logo"> -->
+      <h1>TODO: Your Name</h1>
+    </div>
+    <nav>
+      <a href="#available">Shop</a>
+      <a href="#about">About</a>
+      <a href="mailto:TODO:your@email.com">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="available" aria-labelledby="available-heading">
+    <h2 id="available-heading">Available paintings</h2>
+    <p>Original works • Ships from Finland • Secure checkout via Stripe</p>
+  </section>
+
+  <main class="grid">
+    <!-- PRODUCT 1 -->
+    <article class="card">
+      <img src="TODO:painting-1.jpg" alt="TODO: Title – acrylic on canvas">
+      <div class="content">
+        <div class="row">
+          <div class="title">TODO: Title</div>
+          <span class="badge">Original</span>
+        </div>
+        <div class="meta">Acrylic on canvas • 40 × 50 cm • 2025</div>
+        <div class="price">€TODO</div>
+        <a class="btn" href="TODO:https://buy.stripe.com/your-link" rel="nofollow">Buy with Stripe</a>
+      </div>
+    </article>
+
+    <!-- PRODUCT 2 (example sold) -->
+    <article class="card sold" aria-label="Sold item">
+      <img src="TODO:painting-2.jpg" alt="TODO: Title – oil on canvas">
+      <div class="content">
+        <div class="row">
+          <div class="title">TODO: Title</div>
+          <span class="badge" style="color:#f7c5c5;border-color:#7a2d2d;background:#2a1717;">Sold</span>
+        </div>
+        <div class="meta">Oil on canvas • 30 × 40 cm • 2025</div>
+        <div class="price">€TODO</div>
+        <span class="btn" aria-disabled="true" style="pointer-events:none;opacity:.7;">Sold out</span>
+      </div>
+    </article>
+
+    <!-- Duplicate the PRODUCT block for more items -->
+  </main>
+
+  <section class="hero" id="about" aria-labelledby="about-heading">
+    <h2 id="about-heading">About the artist</h2>
+    <p>TODO: 2–3 sentences about you and your work.</p>
+    <h3>Shipping & returns</h3>
+    <p>Ships within 3–5 business days. EU shipping via Posti/UPS with tracking. Returns accepted within 14 days; buyer pays return shipping unless item is damaged. For issues, email <a href="mailto:TODO:your@email.com">TODO:your@email.com</a>.</p>
+    <h3>Privacy</h3>
+    <p>We only collect the information needed to fulfill your order. Payments are processed by Stripe; we don’t see your full card details.</p>
+  </section>
+
+  <footer>
+    <div>© <span id="y"></span> TODO: Your Name</div>
+    <div class="policies">
+      <span>Business location: TODO: City, Finland</span>
+      <a href="mailto:TODO:your@email.com">Contact</a>
+      <a href="#about">Policies</a>
+      <!-- Add Instagram link if you have one -->
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
